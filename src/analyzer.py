@@ -56,7 +56,7 @@ class HelathAnalyzer:
         ax.plot(
             x_vals, y_vals, 
             color="red", 
-            linewidth=3, 
+            linewidth=2, 
             label=f"Regressionlinje: y = {self.slope:.2f}x + {self.intercept:.1f} (R^2 = {self.r_squared:.2f})"
             )
 
